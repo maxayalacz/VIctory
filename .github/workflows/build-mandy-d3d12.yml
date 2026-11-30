@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Install Rust toolchain from d3d12/rust-toolchain.toml
         shell: pwsh
@@ -86,7 +86,7 @@ jobs:
           Get-ChildItem -Path $out -Depth 2 | Format-Table FullName, Length
 
       - name: Upload Windows x64 artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: mandy-d3d12-windows-x64
           path: dist/mandy-d3d12-windows-x64
